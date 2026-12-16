@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=whit" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Data-Masking-Protection/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-Masking-Protection?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Data-Masking-Protection/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-Masking-Protection?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -58,7 +58,7 @@ The global data masking market is valued at approximately **$1.1B–$1.35B in 20
 
 ## 🐙 Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
 - **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub Repo stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
   Self-hosted web application offering automated regex/manual redaction, metadata stripping, and sanitization for sensitive financial, legal, and medical PDF documents.
@@ -169,4 +169,4 @@ If you found this curated list helpful, please consider:
 
 ## ⚠️ Disclaimer
 
-This repository is for informational and educational purposes only. Pricing, company valuations, and star counts are based on publicly available data at the time of update and are subject to change.
+This repository is for informational and educational purposes only. Pricing, company valuations, and Stars_Counts are based on publicly available data at the time of update and are subject to change.
