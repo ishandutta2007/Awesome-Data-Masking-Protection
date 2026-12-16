@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global data masking market is valued at approximately **$1.1B–$1.35B in 2025** and is projected to reach **$1.3B–$1.54B in 2026** (10.4%–15.8% CAGR), driven by stricter privacy regulations (CCPA, DORA, DPDP Act), cloud DevOps adoption, and AI data governance. The sector is **moderately fragmented**: established enterprise giants (such as IBM, Oracle, and Informatica) hold substantial share with broad governance suites, while specialized security vendors and cloud-native startups compete actively on agile, AI-driven PII discovery and automated pipeline integration.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Data Protection and Masking (Foundry)](https://palantir.com)**  
-
-  Enterprise data governance and security suite enforcing purpose-based access controls, dynamic column/row masking, cryptographic hashing, and fine-grained sensitivity markings across operational ontologies.
-
-
-
-- **[Immuta](https://immuta.com)**  
-
-  Cloud data security platform automating attribute-based access control (ABAC), dynamic data masking, k-anonymization, and real-time query auditing across Snowflake, Databricks, BigQuery, and Redshift.
-
-
-
-- **[Privacera](https://privacera.com)**  
-
-  Enterprise data governance and privacy platform (founded by the creators of Apache Ranger) providing unified fine-grained access control, encryption, and dynamic PII masking across hybrid clouds.
-
-
-
-- **[Skyflow](https://skyflow.com)**  
-
-  Zero-trust Data Privacy Vault API isolating, tokenizing, and governing sensitive PII, PCI, and PHI records with polymorphic encryption and fine-grained access workflows.
-
-
-
-- **[Delphix (by Perforce)](https://delphix.com)**  
-
-  Automated DevOps data virtualization and static data masking platform delivering compliant, referentially intact masked database copies for staging, QA, and AI training.
-
-
-
-- **[Protegrity](https://protegrity.com)**  
-
-  Enterprise data-centric security platform offering vaultless tokenization, format-preserving encryption (FPE), and fine-grained data masking across cloud warehouses and mainframes.
-
-
-
-- **[Baffle](https://baffle.io)**  
-
-  No-code data protection and privacy-preserving analytics platform providing application-level encryption, dynamic data masking, and tokenization without modifying existing app code.
-
-
-
-- **[Thales CipherTrust Data Security Platform](https://thalesgroup.com)**  
-
-  Enterprise data discovery, classification, transparent encryption, key management, and format-preserving tokenization suite for regulated hybrid cloud environments.
-
-
-
-- **[Informatica Cloud Data Governance & Privacy](https://informatica.com)**  
-
-  AI-powered enterprise data privacy suite uniting automated PII discovery, risk scoring, persistent/dynamic data masking, and subject registry workflows.
-
-
-
-- **[BigID](https://bigid.com)**  
-
-  Enterprise data intelligence platform specializing in ML-driven sensitive data discovery, PII/PHI classification, data minimization, and privacy compliance automation.
+| Product | Description | Company Size (Valuation / Revenue) | Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Data Protection and Masking (Foundry)](https://palantir.com)** | Enterprise data governance and security suite enforcing purpose-based access controls, dynamic column/row masking, cryptographic hashing, and fine-grained sensitivity markings across operational ontologies. | ~$360B–$435B market cap (~$7.2B TTM revenue) | ~$1M+/yr enterprise contracts (symbolic £1 discovery packages on UK G-Cloud) | No public free tier; developer/builder portal (`build.palantir.com`) for AIP/Foundry workflows & guided enterprise Bootcamps |
+| **[Thales CipherTrust Data Security Platform](https://thalesgroup.com)** | Enterprise data discovery, classification, transparent encryption, key management, and format-preserving tokenization suite for regulated hybrid cloud environments. | ~€56.3B market cap (~€22.8B TTM revenue) | Modular enterprise quotes (DPoD/CDSPaaS usage-based subscriptions) | Free-forever Community Edition (CipherTrust Manager + 2 enterprise CipherTrust Connectors); 90-day free trial for CRDP & Secrets Management |
+| **[Informatica Cloud Data Governance & Privacy](https://informatica.com)** | AI-powered enterprise data privacy suite uniting automated PII discovery, risk scoring, persistent/dynamic data masking, and subject registry workflows. | ~$7.5B–$7.9B market cap (~$1.6B–$1.8B annual revenue) | Starts ~$100,000+/yr (IPU consumption-based via IDMC) | 30-day free trial for modular IDMC services (sandboxed, limited data capacity); PoC required for full CDGP |
+| **[BigID](https://bigid.com)** | Enterprise data intelligence platform specializing in ML-driven sensitive data discovery, PII/PHI classification, data minimization, and privacy compliance automation. | ~$1B–$1.25B valuation (~$108M+ ARR) | Starts ~$25,000/yr (Express tier; standard enterprise $75K–$175K+/yr) | No self-serve free tier; guided PoCs and risk assessments via sales |
+| **[Immuta](https://immuta.com)** | Cloud data security platform automating attribute-based access control (ABAC), dynamic data masking, k-anonymization, and real-time query auditing across Snowflake, Databricks, BigQuery, and Redshift. | ~$1B valuation (~$23.5M–$100M est. ARR) | Enterprise quote-based (scaled by user types, connectors & environments) | No self-serve free tier; time-bound guided PoC/demo (~few weeks, isolated test cloud/non-prod schemas) |
+| **[Delphix (by Perforce)](https://delphix.com)** | Automated DevOps data virtualization and static data masking platform delivering compliant, referentially intact masked database copies for staging, QA, and AI training. | ~$476M est. acquisition value (~$124M ARR) | Enterprise subscription quote (scaled by data environments & systems integrated) | No self-serve free tier; guided PoC/custom demo via Perforce sales engineering |
+| **[Skyflow](https://skyflow.com)** | Zero-trust Data Privacy Vault API isolating, tokenizing, and governing sensitive PII, PCI, and PHI records with polymorphic encryption and fine-grained access workflows. | ~$290M–$410M valuation (~$24M–$30M+ est. revenue) | Starts in high tens of thousands/yr (avg. ~$195,000/yr ACV, priced by data subjects/records protected) | No permanent public free tier; structured free trial/sandbox evaluation provisioned case-by-case |
+| **[Privacera](https://privacera.com)** | Enterprise data governance and privacy platform (founded by the creators of Apache Ranger) providing unified fine-grained access control, encryption, and dynamic PII masking across hybrid clouds. | ~$63.5M–$68M total funding (~$22M–$38.5M est. ARR) | Enterprise quote-based (scaled by data sources & cloud environments) | No self-serve free tier; tailored pilot/PoC evaluations via sales |
+| **[Protegrity](https://protegrity.com)** | Enterprise data-centric security platform offering vaultless tokenization, format-preserving encryption (FPE), and fine-grained data masking across cloud warehouses and mainframes. | Privately held (~$50M–$100M est. revenue) | Enterprise quote-based (scaled by cloud/hybrid pipelines) | No production free trial; AI Developer Edition & API Playground (restricted to simulated data/non-prod, limited throughput) |
+| **[Baffle](https://baffle.io)** | No-code data protection and privacy-preserving analytics platform providing application-level encryption, dynamic data masking, and tokenization without modifying existing app code. | ~$80M Series B valuation (~$3.3M–$7.6M est. ARR) | Enterprise B2B subscription quote (scaled by protected data stores & encryption volume) | No public free tier or self-serve trial; customized PoCs/pilots via sales engineering |
 
 
 
